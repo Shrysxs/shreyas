@@ -1,7 +1,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
-import { NavItemGitHub } from "@/components/nav-item-github";
+import { NavItemResume } from "@/components/nav-item-resume";
 import { NavScrollspy } from "@/components/nav-scrollspy";
 import { MAIN_NAV } from "@/config/site";
 import { cn } from "@/lib/utils";
@@ -37,7 +37,7 @@ export function SiteHeader() {
         <NavScrollspy className="max-sm:hidden" items={MAIN_NAV} />
 
         <div className="flex items-center gap-2">
-          <NavItemGitHub />
+          <NavItemResume />
           <ToggleTheme />
           <MobileNav className="sm:hidden" items={MAIN_NAV} />
         </div>

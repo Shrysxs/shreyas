@@ -215,7 +215,7 @@ visual debt/inconsistency inherited from the clone.
 
 ## 9. Explicitly Out of Scope (for now)
 
-(Resume: now included — `public/Shreyas_Borade_Resume.pdf`, shown by the Resume panel with View/Download.)
+(Resume: now included — `public/Shreyas_Borade_Resume.pdf`, opened from the résumé icon button in the site header, which replaced the GitHub button.)
 
 - Custom color theming — mono plus the single amber accent per section 8
 - Fabricated blog posts or registry components — leave both scaffolds empty

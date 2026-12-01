@@ -9,7 +9,6 @@ import { Hackathons } from "@/features/profile/components/hackathons";
 import { Overview } from "@/features/profile/components/overview";
 import { ProfileHeader } from "@/features/profile/components/profile-header";
 import { Projects } from "@/features/profile/components/projects";
-import { Resume } from "@/features/profile/components/resume";
 import { SocialLinks } from "@/features/profile/components/social-links";
 import { TeckStack } from "@/features/profile/components/teck-stack";
 import { SOCIAL_LINKS } from "@/features/profile/data/social-links";
@@ -35,9 +34,6 @@ export default function Page() {
         <Separator />
 
         <SocialLinks />
-        <Separator />
-
-        <Resume />
         <Separator />
 
         <About />
