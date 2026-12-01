@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 import { FlipSentences } from "@/registry/flip-sentences";
 
 import { PronounceMyName } from "./pronounce-my-name";
+import { PuneSky } from "./pune-sky";
 import { VerifiedIcon } from "./verified-icon";
 
 export function ProfileHeader() {
@@ -27,13 +28,11 @@ export function ProfileHeader() {
       <div className="flex flex-1 flex-col">
         <div
           className={cn(
-            "flex grow items-end pb-1 pl-4",
+            "relative flex grow items-end pb-1 pl-4",
             "bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] bg-size-[10px_10px] [--pattern-foreground:var(--color-edge)]/56"
           )}
         >
-          <div className="line-clamp-1 font-mono text-xs text-zinc-300 select-none max-sm:hidden dark:text-zinc-800">
-            ~/shreyas · Pune, IN
-          </div>
+          <PuneSky />
         </div>
 
         <div className="border-t border-edge">
