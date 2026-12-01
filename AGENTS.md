@@ -207,14 +207,16 @@ do not port over ncdai's actual components.
 Keep the original's minimal mono (black/white/gray) aesthetic, tight typography,
 generous whitespace, and restrained motion. Shreyas asked for one accent: amber
 (`--brand` in globals.css, amber-600 light / amber-400 dark, taken from the avatar).
-Use it sparingly — active nav, "current" dots, the winner badge, link-underline hover,
+Exception: social-link icons use each platform's own brand color (requested by Shreyas).
+Use amber sparingly — active nav, "current" dots, the winner badge, link-underline hover,
 selection, focus rings and the terminal prompt. Don't add a second accent color.
 Focus polish on: consistent spacing scale, sharp type hierarchy, and removing any
 visual debt/inconsistency inherited from the clone.
 
 ## 9. Explicitly Out of Scope (for now)
 
-- Resume/CV download button — skip entirely, do not add a placeholder
+(Resume: now included — `public/Shreyas_Borade_Resume.pdf`, shown by the Resume panel with View/Download.)
+
 - Custom color theming — mono plus the single amber accent per section 8
 - Fabricated blog posts or registry components — leave both scaffolds empty
 
