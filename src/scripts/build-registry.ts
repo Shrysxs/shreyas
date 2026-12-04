@@ -109,7 +109,7 @@ export const Index: Record<string, any> = {`;
 
 async function run() {
   try {
-    console.log("💽 Building registry...");
+    console.log("Building registry...");
 
     const result = registrySchema.safeParse(registry);
 
@@ -120,7 +120,7 @@ async function run() {
 
     await buildRegistry(result.data);
 
-    console.log("✅ Done!");
+    console.log("Done!");
   } catch (error) {
     console.error(error);
     process.exit(1);

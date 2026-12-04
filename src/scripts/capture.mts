@@ -68,7 +68,7 @@ async function captureScreenshot({
       quality: type !== "png" ? 90 : undefined,
     });
 
-    console.log(`✅ Screenshot saved:`, filePath);
+    console.log(`Screenshot saved:`, filePath);
   }
 
   await page.close();
@@ -102,9 +102,9 @@ async function main() {
       type: "png",
     });
 
-    console.log("✅ All screenshots captured successfully.");
+    console.log("All screenshots captured successfully.");
   } catch (error) {
-    console.error("⛔️ Error capturing screenshots:", error);
+    console.error("Error capturing screenshots:", error);
   } finally {
     await browser.close();
   }
